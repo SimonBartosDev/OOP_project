@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/spaceBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/spaceSurface"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Medbay"
+            android:textColor="@color/medbayColor"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvMedbayCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textSecondary"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Defeated crew recovers here. XP penalty applied on arrival."
+        android:textColor="@color/textSecondary"
+        android:textSize="12sp"
+        android:padding="12dp"
+        android:background="@color/spaceSurface" />
+
+    <TextView
+        android:id="@+id/tvNoCrewMedbay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Medbay is empty."
+        android:textColor="@color/textSecondary"
+        android:gravity="center"
+        android:padding="24dp"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMedbay"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingVertical="8dp"
+        android:clipToPadding="false" />
+
+    <Button
+        android:id="@+id/btnDischarge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Discharge Selected to Quarters"
+        android:layout_margin="12dp" />
+
+</LinearLayout>

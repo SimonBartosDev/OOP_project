@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#42A5F5</color>
+
+    <color name="spaceBackground">#1C1C1C</color>
+    <color name="spaceSurface">#242424</color>
+    <color name="spaceCard">#2D2D2D</color>
+    <color name="spaceCyan">#42A5F5</color>
+    <color name="spaceGold">#FF9800</color>
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#AAAAAA</color>
+
+    <color name="pilotColor">#FFFFFF</color>
+    <color name="engineerColor">#FFC107</color>
+    <color name="medicColor">#66BB6A</color>
+    <color name="scientistColor">#CE93D8</color>
+    <color name="soldierColor">#EF9A9A</color>
+    <color name="threatColor">#F44336</color>
+    <color name="medbayColor">#42A5F5</color>
+
+    <color name="healthGreen">#4CAF50</color>
+    <color name="healthYellow">#FFC107</color>
+    <color name="healthRed">#F44336</color>
+</resources>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Space Colony</string>
+    <string name="quarters">Quarters</string>
+    <string name="simulator">Simulator</string>
+    <string name="mission_control">Mission Control</string>
+    <string name="medbay">Medbay</string>
+    <string name="recruit_crew">Recruit Crew</string>
+    <string name="statistics">Statistics</string>
+    <string name="save_colony">Save</string>
+    <string name="load_colony">Load</string>
+    <string name="launch_mission">Launch Mission</string>
+    <string name="train_selected">Train Selected</string>
+    <string name="move_to_quarters">Move to Quarters</string>
+    <string name="move_to_simulator">Move to Simulator</string>
+    <string name="move_to_mission_control">Move to Mission Control</string>
+    <string name="discharge">Discharge to Quarters</string>
+    <string name="attack">Attack</string>
+    <string name="defend">Defend</string>
+    <string name="special">Special</string>
+    <string name="finish_mission">Finish</string>
+    <string name="crew_stats">Crew Stats</string>
+    <string name="colony_stats">Colony Stats</string>
+    <string name="no_crew">No crew members here.</string>
+    <string name="select_two">Select 2 or 3 crew members.</string>
+    <string name="saved_ok">Colony saved!</string>
+    <string name="loaded_ok">Colony loaded!</string>
+    <string name="load_failed">No save file found.</string>
+</resources>

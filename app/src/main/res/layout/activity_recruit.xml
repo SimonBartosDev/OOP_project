@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/spaceBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="19dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recruit Crew Member"
+            android:textColor="@color/textPrimary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Name:"
+            android:textColor="@color/textSecondary"
+            android:textSize="14sp"
+            android:paddingBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etCrewName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter name"
+            android:inputType="textPersonName"
+            android:textColor="@color/textPrimary"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Specialization:"
+            android:textColor="@color/textSecondary"
+            android:textSize="14sp"
+            android:paddingBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgSpecialization"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/rbPilot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pilot  (SKL:5 RES:4 HP:20)"
+                android:textColor="@color/textPrimary"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbEngineer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Engineer  (SKL:6 RES:3 HP:19)"
+                android:textColor="@color/textPrimary" />
+
+            <RadioButton
+                android:id="@+id/rbMedic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Medic  (SKL:7 RES:2 HP:18)"
+                android:textColor="@color/textPrimary" />
+
+            <RadioButton
+                android:id="@+id/rbScientist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Scientist  (SKL:8 RES:1 HP:17)"
+                android:textColor="@color/textPrimary" />
+
+            <RadioButton
+                android:id="@+id/rbSoldier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Soldier  (SKL:9 RES:0 HP:16)"
+                android:textColor="@color/textPrimary" />
+
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Info"
+                android:textColor="@color/textPrimary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:paddingBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvSpecInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/textSecondary"
+                android:textSize="13sp"
+                android:text="Pilots excel at Navigation missions.\nSpecial: Evasive Maneuvers — dodge the next attack." />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCreate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="Create" />
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="Cancel" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
